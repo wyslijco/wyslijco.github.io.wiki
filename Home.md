@@ -112,6 +112,9 @@ konta przedstawicieli organizacji, pozwalają nam skrócenie procesu ponownej we
 - **[GitHub Issues](https://github.com/wyslijco/wyslijco.github.io/issues)** - zgłaszanie problemów
 - **[GitHub Discussions](https://github.com/wyslijco/wyslijco.github.io/discussions)** - ogólne pytania i dyskusje
 
+### **📧 Kontakt alternatywny:**
+Jeśli nie możesz skorzystać z GitHub, możesz odezwać się do nas na Instagramie [wyslij.co](https://instagram.com/wyslij_co).
+
 **Dla organizacji:**
 - **[Formularz zgłoszenia](https://github.com/wyslijco/wyslijco.github.io/issues/new/choose)** - dołącz do platformy
 
