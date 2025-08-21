@@ -220,6 +220,8 @@ z plikiem Twojej organizacji. Możesz dodawać produkty na dwa sposoby:
 4. **Stwórz Pull Request** z proponowanymi zmianami
 5. **Automatyczne sprawdzenie** - GitHub zweryfikuje poprawność Twoich zmiany
 
+[Zobacz szczegółowy opis aktualizowania listy produktów](https://github.com/wyslijco/wyslijco.github.io/wiki/Jak-aktualizowa%C4%87-produkty-w-wy%C5%9Blij.co%3F) po weryfikacji i pojawieniu się strony organizacji na wyślij.co.
+
 ---
 
 ## 📦 Format pliku YAML - jak dodawać produkty
