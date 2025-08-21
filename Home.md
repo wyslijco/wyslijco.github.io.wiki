@@ -27,6 +27,8 @@
 3. **Otrzymaj swoją stronę** na `wyslij.co/twojej-organizacji`
 4. **Aktualizuj potrzeby** - zarządzaj listą potrzebnych produktów
 
+[Zobacz szczegółowi opis dodawania organizacji](https://github.com/wyslijco/wyslijco.github.io/wiki/Jak-doda%C4%87-organizacj%C4%99-do-wy%C5%9Blij.co%3F)
+
 ## 🔍 Jak działają strony organizacji?
 
 Każda organizacja otrzymuje dedykowaną podstronę pod adresem zgodnym z szablonem: `wyslij.co/organizacji`, gdzie znajdują się:
@@ -74,6 +76,8 @@ celowe potrzeby.
 
 Zmiany w danych organizacji (w tym listy produktów) także podlegają weryfikacji. Raz zweryfikowane
 konta przedstawicieli organizacji, pozwalają nam skrócenie procesu ponownej weryfikacji do minimum.
+
+[Zobacz szczegółowi opis dodawania organizacji](https://github.com/wyslijco/wyslijco.github.io/wiki/Jak-doda%C4%87-organizacj%C4%99-do-wy%C5%9Blij.co%3F)
 
 ## 💻 Otwarta technologia
 
