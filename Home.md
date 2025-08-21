@@ -27,7 +27,7 @@
 3. **Otrzymaj swoją stronę** na `wyslij.co/twojej-organizacji`
 4. **Aktualizuj potrzeby** - zarządzaj listą potrzebnych produktów
 
-[Zobacz szczegółowi opis dodawania organizacji](https://github.com/wyslijco/wyslijco.github.io/wiki/Jak-doda%C4%87-organizacj%C4%99-do-wy%C5%9Blij.co%3F)
+[Zobacz szczegółowy opis dodawania organizacji](https://github.com/wyslijco/wyslijco.github.io/wiki/Jak-doda%C4%87-organizacj%C4%99-do-wy%C5%9Blij.co%3F)
 
 ## 🔍 Jak działają strony organizacji?
 
