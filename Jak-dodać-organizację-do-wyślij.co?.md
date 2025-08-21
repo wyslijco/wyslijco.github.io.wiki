@@ -1,5 +1,3 @@
-# Jak dodać organizację do wyślij.co?
-
 **Przewodnik krok po kroku dla organizacji charytatywnych**
 
 ![wyślij.co logo](https://github.com/wyslijco/wyslijco.github.io/assets/200957/65435e0b-d446-4a5c-b174-27e37c16e783)
