@@ -341,6 +341,9 @@ O: Nic się nie stanie! Nasz projekt ma system weryfikacji - jeśli coś jest ź
 - 💬 **[GitHub Discussions](https://github.com/wyslijco/wyslijco.github.io/discussions)** - zadaj pytanie publicznie
 - 🐛 **[GitHub Issues](https://github.com/wyslijco/wyslijco.github.io/issues)** - zgłoś problem techniczny
 
+### **📧 Kontakt alternatywny:**
+Jeśli nie możesz skorzystać z GitHub, możesz odezwać się do nas na Instagramie [wyslij.co](https://instagram.com/wyslij_co).
+
 ---
 
 **💝 Dziękujemy za zainteresowanie dołączeniem do wyślij.co!**  
