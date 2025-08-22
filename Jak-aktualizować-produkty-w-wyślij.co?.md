@@ -102,7 +102,7 @@ produkty:
 nazwa: Schronisko dla psów "Przyjazne łapki"
 adres: przyjaznym-lapkom
 strona: https://przyjazne-lapki.pl
-krs: 1234567890
+krs: "1234567890"
 
 dostawa:
   ulica: ul. Schroniskowa 15
@@ -125,7 +125,7 @@ produkty:
 nazwa: Schronisko dla psów "Przyjazne łapki"
 adres: przyjaznym-lapkom
 strona: https://przyjazne-lapki.pl
-krs: 1234567890
+krs: "1234567890"
 
 dostawa:
   ulica: ul. Schroniskowa 15
