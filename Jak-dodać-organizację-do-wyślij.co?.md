@@ -180,7 +180,7 @@ Kliknij **"Submit new issue"** - formularz zostanie automatycznie wysłany do na
 #### 2. **Kontakt weryfikacyjny** (3-5 dni)
 Nasz zespół skontaktuje się z Twoją organizacją przez **oficjalne kanały**:
 - 📞 Telefon z Twojej strony internetowej
-- 📧 Email kontaktowy z rejestru KRS
+- 📧 Email kontaktowy z Twojej strony internetowej
 - 🌐 Formularz kontaktowy na stronie organizacji
 
 **Przygotuj się na pytania:**
@@ -239,6 +239,7 @@ dostawa:
   kod: 00-001
   miasto: Warszawa
   telefon: 123 456 789
+  email: kontakt@organizacja.pl
   kod_paczkomatu: WAW01M # opcjonalnie
   dodatkowe_informacje: Dzwońcie przed dostawą # opcjonalnie
 
