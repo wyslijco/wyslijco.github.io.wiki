@@ -102,13 +102,14 @@ produkty:
 nazwa: Schronisko dla psów "Przyjazne łapki"
 adres: przyjaznym-lapkom
 strona: https://przyjazne-lapki.pl
-krs: "1234567890"
+krs: 1234567890
 
 dostawa:
   ulica: ul. Schroniskowa 15
   kod: 00-001
   miasto: Warszawa
   telefon: 123 456 789
+  email: kontakt@przyjazne-lapki.pl
 
 produkty:
   - nazwa: "Karma dla psów 10kg"
@@ -124,13 +125,14 @@ produkty:
 nazwa: Schronisko dla psów "Przyjazne łapki"
 adres: przyjaznym-lapkom
 strona: https://przyjazne-lapki.pl
-krs: "1234567890"
+krs: 1234567890
 
 dostawa:
   ulica: ul. Schroniskowa 15
   kod: 00-001
   miasto: Warszawa
   telefon: 123 456 789
+  email: kontakt@przyjazne-lapki.pl
 
 produkty:
   # ZMIENIŁEM: lepsza karma z opisem
